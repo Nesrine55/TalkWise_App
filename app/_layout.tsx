@@ -52,6 +52,30 @@ function RootLayoutNav() {
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       <Stack>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+        <Stack.Screen 
+          name="play-learn" 
+          options={{ 
+            title: 'Hikma Quest',
+            headerShown: true,
+            presentation: 'card'
+          }} 
+        />
+        <Stack.Screen 
+          name="improve-message" 
+          options={{ 
+            title: 'Improve Message',
+            headerShown: true,
+            presentation: 'card'
+          }} 
+        />
+        <Stack.Screen 
+          name="my-progress" 
+          options={{ 
+            title: 'My Progress',
+            headerShown: true,
+            presentation: 'card'
+          }} 
+        />
         <Stack.Screen name="modal" options={{ presentation: 'modal' }} />
       </Stack>
     </ThemeProvider>
